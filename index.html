@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Christian History Daily — the full human story</title>
-<meta name="description" content="A daily reader for the full human story of Christian history — saints and scholars, popes and reformers, wars and councils, hymns and art. Free on iOS and Android.">
+<meta name="description" content="A daily reader for Christian history: saints and scholars, wars and councils, and a thousand masterworks of Christian art. Free on iOS and Android.">
 <link rel="canonical" href="https://christianhistorydaily.com/">
 
 <!-- Open Graph / social share -->
 <meta property="og:site_name" content="Christian History Daily">
 <meta property="og:title" content="Christian History Daily">
-<meta property="og:description" content="The full human story of Christian history, one day at a time.">
+<meta property="og:description" content="The full human story of Christian history, one day at a time, with a thousand masterworks of Christian art.">
 <meta property="og:image" content="https://christianhistorydaily.com/assets/og-share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -19,12 +19,13 @@
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Christian History Daily">
-<meta name="twitter:description" content="The full human story of Christian history, one day at a time.">
+<meta name="twitter:description" content="The full human story of Christian history, one day at a time, with a thousand masterworks of Christian art.">
 <meta name="twitter:image" content="https://christianhistorydaily.com/assets/og-share.png">
 
 <meta name="theme-color" content="#FAFAF7">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-itunes-app" content="app-id=6781130779">
 
 <!-- Fonts -->
 <link href="assets/fonts/fonts.css" rel="stylesheet">
@@ -37,7 +38,8 @@
   "@type": "MobileApplication",
   "name": "Christian History Daily",
   "url": "https://christianhistorydaily.com/",
-  "description": "A daily reader for the full human story of Christian history — saints and scholars, popes and reformers, wars and councils, hymns and art.",
+  "description": "A daily reader for Christian history: saints and scholars, wars and councils, and a thousand masterworks of Christian art.",
+  "inLanguage": ["en", "es"],
   "operatingSystem": "iOS, Android",
   "applicationCategory": "EducationApplication",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -92,6 +94,8 @@
     color: var(--ink60); padding-bottom: 14px; border-bottom: 1px solid var(--ink);
   }
   .mast-date .gold { color: var(--gold); }
+  @media (max-width: 400px) { .mast-date { letter-spacing: 0.08em; } }
+  @media (max-width: 640px) { .hero .sub { padding: 0 20px; } }
 
   /* ————— hero ————— */
   .hero { text-align: center; padding: 72px 0 0; }
@@ -170,6 +174,7 @@
   .col .num { font-family: var(--serif); font-size: 15px; font-style: italic; color: var(--rust); display: block; margin-bottom: 14px; }
   .col h3 { font-family: var(--serif); font-weight: 400; font-size: 22px; letter-spacing: -0.015em; margin-bottom: 10px; }
   .col p { color: var(--ink60); font-size: 15.5px; line-height: 1.6; }
+  .lib-note { max-width: 62ch; margin: 44px auto 0; text-align: center; color: var(--ink60); font-size: 15.5px; line-height: 1.6; }
 
   /* ————— the reader: carousel + editorial ————— */
   .reads { background: var(--gold-wash); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
@@ -262,7 +267,7 @@
 
 <header class="mast wrap">
   <div class="mast-date mono">
-    <span>Vol. I &nbsp;·&nbsp; A Daily Reader</span>
+    <span>Vol. III &nbsp;·&nbsp; A Daily Reader</span>
     <span class="gold" aria-hidden="true">◆</span>
     <span>Est. MMXXVI</span>
   </div>
@@ -275,7 +280,7 @@
       <p class="kicker mono">Christian History Daily</p>
     </div>
     <h1 class="rv on" style="transition-delay:.15s">The full <em>human story</em> of Christian history.</h1>
-    <p class="sub rv on" style="transition-delay:.3s">Saints and scholars, popes and reformers, wars and councils, hymns and art — two thousand years, one day at a time.</p>
+    <p class="sub rv on" style="transition-delay:.3s">Saints and scholars, popes and reformers, wars and councils, hymns and art, read one day at a time.</p>
     <div class="badges rv on" style="transition-delay:.45s">
       <a class="badge" href="https://apps.apple.com/us/app/christian-history-daily/id6781130779">
         <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
@@ -286,7 +291,7 @@
         <span class="b-txt"><span class="b-top">Get it on</span><span class="b-bot">Google Play</span></span>
       </a>
     </div>
-    <p class="hero-note rv on" style="transition-delay:.55s">Free · iOS &amp; Android</p>
+    <p class="hero-note rv on" style="transition-delay:.55s">Free · iOS &amp; Android · English &amp; <span lang="es">Español</span></p>
   </div>
 
   <div class="plate-band">
@@ -332,17 +337,17 @@
       <div class="col rv">
         <span class="num" aria-hidden="true">I.</span>
         <h3>On this day</h3>
-        <p>Every date opens onto the same day across twenty centuries — a conversion on the Damascus road, a city fallen, a council convened, a hymn first sung.</p>
+        <p>Each day the app shows stories from that date across twenty centuries: a conversion on the Damascus road, the fall of a city, a church council, the first performance of a hymn.</p>
       </div>
       <div class="col rv" style="transition-delay:.1s">
         <span class="num" aria-hidden="true">II.</span>
         <h3>The whole story</h3>
-        <p>Not a devotional, not a textbook. The saints and the schisms, the cathedrals and the controversies — history told with its politics and its poetry intact.</p>
+        <p>The saints and the schisms, the cathedrals and the controversies. Each story is told as history, with its politics.</p>
       </div>
       <div class="col rv" style="transition-delay:.2s">
         <span class="num" aria-hidden="true">III.</span>
-        <h3>No feed. No algorithm.</h3>
-        <p>Nothing here is engineered to keep you scrolling. Read what catches you, follow it as deep as you like, and put it down.</p>
+        <h3>From Lalibela to Cusco</h3>
+        <p>A thousand masterworks of Christian art, one with each day’s reading: a church cut from the rock at Lalibela, a life of Christ painted for a Mughal prince, Rublev’s Trinity, an archangel with a harquebus from the Cusco school.</p>
       </div>
     </div>
   </section>
@@ -371,20 +376,44 @@
       </div>
       <div class="reads-copy rv" style="transition-delay:.12s">
         <h2>History that <em>rewards curiosity.</em></h2>
-        <p class="drop">A blinding light on the road to Damascus. A vision before battle. A weeping scholar in a Milan garden. The walls of Constantinople breached after a fifty-three-day siege. Every card is a true story, told well, with the art to match.</p>
-        <p class="muted">And every story is a doorway — themes, scripture, people, and places, one tap deeper. Some days you read a card. Some days you fall down the rabbit hole. Both are the point.</p>
+        <p class="drop">A blinding light on the road to Damascus. A vision before battle. A weeping scholar in a Milan garden. The walls of Constantinople breached after a fifty-three-day siege. Each card tells a true story, with the art that goes with it.</p>
+        <p class="muted">Each story links to its themes, scripture, people and places, so you can keep reading. Some sacred-music stories include a recording you can play.</p>
       </div>
     </div>
   </section>
 
+  <section class="wrap">
+    <p class="sec-kicker mono rv">New in Volume III</p>
+    <h2 class="sec-title rv">The Library <em>has three&nbsp;rooms.</em></h2>
+    <!-- TODO after screenshot capture: three Library screens (Chronicle, Gallery, Shelf) -->
+    <div class="cols">
+      <div class="col rv">
+        <span class="num" aria-hidden="true">I.</span>
+        <h3>The Chronicle</h3>
+        <p>A timeline of Christian history from the Patriarchs to the present, in fourteen chapters, among them Fathers and Martyrs, Councils and Creeds, and Monks and Missions. Each story you read is added as a small portrait, so the timeline fills in as you read.</p>
+      </div>
+      <div class="col rv" style="transition-delay:.1s">
+        <span class="num" aria-hidden="true">II.</span>
+        <h3>The Gallery</h3>
+        <p>The masterworks, arranged by age, artist, collection or region (Western Europe, Byzantium and the East, Africa, Asia, the Americas), or on a timeline. Each work opens full-screen, and Wander shows the works you have found in random order.</p>
+      </div>
+      <div class="col rv" style="transition-delay:.2s">
+        <span class="num" aria-hidden="true">III.</span>
+        <h3>The Shelf</h3>
+        <p>Keep any story with the bookmark and find it here, grouped by month, with a log of everything you have read.</p>
+      </div>
+    </div>
+    <p class="lib-note rv">All three rooms are open to every reader and fill in through the daily reading. A one-time purchase lets you open any story or masterwork without waiting.</p>
+  </section>
+
   <section class="traditions wrap">
-    <p class="sec-kicker mono rv">One story, many rooms</p>
+    <p class="sec-kicker mono rv">All traditions</p>
     <p class="list rv">Catholic <b aria-hidden="true">·</b> Orthodox <b aria-hidden="true">·</b> Anglican <b aria-hidden="true">·</b> Reformed</p>
-    <p class="after rv">Treated evenhandedly, in triumph and in fault.</p>
+    <p class="after rv">Treated evenhandedly, failures included.</p>
   </section>
 
   <section class="cta wrap">
-    <img class="mark rv" src="assets/app-icon.jpg" alt="Christian History Daily app icon — a gold cross over a globe" width="480" height="480" loading="lazy">
+    <img class="mark rv" src="assets/app-icon.jpg" alt="Christian History Daily app icon — a gold cross over a blue globe with gold stars" width="480" height="480" loading="lazy">
     <h2 class="rv">Today has a history. <em>Read it.</em></h2>
     <p class="free rv">Free on iOS and Android.</p>
     <div class="badges rv">
